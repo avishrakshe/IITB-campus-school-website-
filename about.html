@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iitcampusschool.ac.in</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/9109625e45.js" crossorigin="anonymous"></script></head>
+
+<body>
+
+    <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="image/logo.png"></a>
+
+            <div class="nav-links"id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="https://youtube.com/@iitbcampusschool">YOUTUBE</a></li>
+                                        <!--<li><a href="">ENROLMENT</a></li>-->
+                    <li><a href="enrollment.html">ADMISSON</a></li>
+                    <li><a href="">STAFF</a></li>
+                    <li><a href="contact.html">CONTACT US</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+            </nav>
+            <h1>About Us</h1>
+    </section>
+
+    <!-- ---------------about us-->
+
+    <section class="about-us">
+            <div class="row">
+                <div class="about-col">
+                    <h1>Welcome To I.I.T Campus School & Jr. College</h1>
+                    <p>IITB Campus School & Jr. College was founded in 1976 under the aegis of the Society in a single room in the Estate Office.Prof. K. C. Sahu from Earth Science Department was instrumental in establishing and dedicating this school to the society of IIT Bombay. <br>
+                      The school started off with about 20 students and Mrs. Philomina Jacob was the first teacher who had the rare privilege of serving this legendary school as its first faculty in the very first year of its glorious launching with greater hope, piety & expectations. This legacy was carried forward by Ms. P. Sahu who became the first Headmistress of Campus School and the school moved in the path of success under the table leadership of Prof. Pai from Mathematics Department as Chairman and Mr. Pal Choudhary of Estate Office as Secretary. In 1978 the school shifted to the present building. With dedication, devotion and determination, the teachers carried on their strong shoulders the responsibility of imparting quality education.</p>
+                      <a href=""class="hero-btn red-btn">EXPLORE NOW</a>
+                </div>
+                <div class="about-col">
+                    <img src="image/studentccc.png" alt="Student Council">
+                </div>
+            </div>
+    </section>
+   
+ <!-- footer -->
+ <section class="footer">
+    <h4>About Us</h4>
+    <p>IITB Campus School & Jr. College was founded in 1979 under the aegis of the Socity in a single room in the Estate Office. <br>Prof. K. C. Sahu from Earth Science Department was instrumental in establishing and dedicating this school to the socitey of IIT Bombay.</p>
+    <div class="icons">
+        <i class="fa fa-facebook"></i>
+        <i class="fa fa fa-twitter"></i>
+        <i class="fa fa-linkedin"></i>
+        <i class="fa fa-instagram"></i>
+    </div>
+    <p>Made by <i class="fa fa-heart-o"></i> Avish.R.</p>
+ </section>
+ 
+ <!---------------javascript for toggle menu-->
+
+    <script>
+
+        var navLinks = document.getElementById("navLinks");
+        function showMenu(){
+            navLinks.style.right = "0";
+        }
+        function hideMenu(){
+            navLinks.style.right = "-200px";
+        }
+
+    </script>
+
+
+
+
+</body>
+
+</html>
